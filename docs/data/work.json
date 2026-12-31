@@ -1,8 +1,8 @@
 [
   {
     "title": "Field to Fleece Study",
-    "summary": "A material-first project exploring local wool preparation and yarn behavior across weave structures.",
-    "materials": ["Wool", "Linen"],
+    "summary": "A material-first project exploring wool preparation and yarn behavior across weave structures.",
+    "materials": ["Wool"],
     "stages": ["Processing", "Spinning"],
     "year": "2025",
     "image": "assets/img/work/field to fleece study.jpeg",
